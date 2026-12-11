@@ -155,11 +155,11 @@ button { font: inherit; color: inherit; }
 .crest span { position: relative; font-family: var(--sans); font-weight: 700; font-size: 12.5px; letter-spacing: .1em; padding-left: .1em; }
 .crest--light { background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
 
-/* Logo mark (assets/img/logo-mark-*.png, cut from the chambers' logo) */
-.logo-mark { display: block; flex: none; width: 52px; height: 52px; object-fit: contain; }
-.chamber-card__top .logo-mark { width: 50px; height: 50px; }
-.disclaimer__band .logo-mark { width: 54px; height: 54px; }
-.site-footer__brand .logo-mark { width: 84px; height: 84px; }
+/* Logo mark: scales + GA emblem cut from the chambers' logo (logo-mark.png light bg, logo-mark-on-dark.png dark bg) */
+.logo-mark { display: block; flex: none; height: 52px; width: auto; aspect-ratio: 480 / 431; object-fit: contain; }
+.chamber-card__top .logo-mark { height: 46px; }
+.disclaimer__band .logo-mark { height: 50px; }
+.site-footer__brand .logo-mark { height: 84px; }
 
 /* ---------- Buttons (pills) ---------- */
 
@@ -237,7 +237,7 @@ button { font: inherit; color: inherit; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand__text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand__name { font-family: var(--display); font-size: 21px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
-.brand__sub { font-family: var(--display); font-size: 10.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--slate); margin-top: 3px; }
+.brand__sub { white-space: nowrap; font-family: var(--sans); font-size: 10px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--slate); margin-top: 3px; }
 
 .site-nav { flex: 1; display: flex; justify-content: center; align-items: center; gap: 4px; }
 .site-nav__label, .site-nav__cta { display: none; }
@@ -284,7 +284,7 @@ button { font: inherit; color: inherit; }
 }
 .hero__bg::after {
   content: ""; position: absolute; width: 620px; height: 620px; right: -120px; bottom: -160px;
-  background: url("../img/logo-mark-dark.png") center / contain no-repeat;
+  background: url("../img/logo-mark.png") center / contain no-repeat;
   opacity: .045;
 }
 .hero__bg::before {
@@ -842,7 +842,7 @@ html.disclaimer-ok.disclaimer-reopen .disclaimer { display: flex; }
   .nav-toggle { margin-left: auto; }
   .brand__name { font-size: 18px; }
   .brand__sub { font-size: 9.5px; letter-spacing: .1em; }
-  .site-header .logo-mark { width: 44px; height: 44px; }
+  .site-header .logo-mark { height: 44px; }
   .preview-strip { font-size: 11px; }
 
   .pill { font-size: 10px; letter-spacing: .08em; }
